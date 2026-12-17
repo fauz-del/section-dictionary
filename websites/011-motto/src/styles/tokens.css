@@ -1,0 +1,24 @@
+:root {
+  /* =========================================
+     MOTTA COLOR THEME
+     ========================================= */
+  --cream: #FFF8F0;
+  --cream-soft: rgba(255, 248, 240, 0.72);
+  --pink-glow: #FF758F;
+  --red-core: #D92638;
+  --orange-warm: #F46036;
+  --crimson-deep: #8F152B;
+
+  /* =========================================
+     TYPOGRAPHY SYSTEM
+     ========================================= */
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-body: 'Plus Jakarta Sans', -apple-system, sans-serif;
+  --font-mono: 'Space Mono', monospace;
+
+  /* =========================================
+     BORDERS & SPACING
+     ========================================= */
+  --border-thin: 1px solid var(--crimson-deep);
+  --container-max: 1360px;
+}
