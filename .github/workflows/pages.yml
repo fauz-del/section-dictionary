@@ -28,10 +28,12 @@ jobs:
           npm run build
       - name: Stage site artifact
         run: |
-          mkdir -p _site
-          cp -r * _site/
-          rm -rf _site/websites/011-motto/*
-          cp -r websites/011-motto/dist/* _site/websites/011-motto/
+          mkdir -p ../_site
+          cp -r ./* ../_site/
+          rm -rf ../_site/websites/011-motto
+          mkdir -p ../_site/websites/011-motto
+          cp -r websites/011-motto/dist/* ../_site/websites/011-motto/
+          mv ../_site ./_site
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
